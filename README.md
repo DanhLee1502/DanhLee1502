@@ -17,5 +17,4 @@
 
 
 
-| ------------- | ------------- |
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=DanhLee1502&theme=meta-light&hide_border=true)](https://git.io/streak-stats)
