@@ -28,13 +28,7 @@ I like turning raw data into clear answers. I clean and model data, test whether
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-<img src="https://skillicons.dev/icons?i=py,r,c,cpp,java,ts,html&perline=12" />
-</p>
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,kafka,docker,githubactions,git,latex,ps&perline=12" />
-</p>
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,react,nextjs,qt&perline=12" />
+<img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,sklearn,pytorch,docker,git&perline=12" />
 </p>
 
 **Also:** pandas, NumPy, Matplotlib, Apache Spark (PySpark), statsmodels, LightGBM, Optuna, Jupyter
