@@ -4,7 +4,6 @@
 **Final-year Data Science student, Faculty of Applied Mathematics, Saigon University** · Ho Chi Minh City, Vietnam
 
 - 🔭 I'm currently working on **Data Science and Artificial Intelligence**
-- 🌱 I'm currently learning **Python, Java, C, C++, HTML,...**
 - 💼 Looking for a **Data Science, Data Analyst or Data Engineer internship** in Ho Chi Minh City, starting January 2027
 - 📫 How to reach me **ledanh740@gmail.com**
 
@@ -28,7 +27,7 @@ I like turning raw data into clear answers. I clean and model data, test whether
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
-<img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,sklearn,pytorch,docker,git&perline=12" />
+<img src="https://skillicons.dev/icons?i=py,r,c,cpp,postgres,mysql,sklearn,pytorch,docker,git&perline=12" />
 </p>
 
 **Also:** pandas, NumPy, Matplotlib, Apache Spark (PySpark), statsmodels, LightGBM, Optuna, Jupyter
